@@ -1,12 +1,12 @@
 metadata:
-  last_updated: '2026-11-16'
+  last_updated: '2026-11-23'
 papers:
   6I0mg_EAAAAJ:-f6ydRqryjwC:
     citations: 4
     title: 'AI Engram: In Search of Memory Traces in Artificial Intelligence'
     year: '2026'
   6I0mg_EAAAAJ:2osOgNQ5qMEC:
-    citations: 67
+    citations: 68
     title: Orai1 and Orai3 in combination with Stim1 mediate the majority of store-operated calcium entry in astrocytes
     year: '2017'
   6I0mg_EAAAAJ:3fE2CSJIrl8C:
@@ -46,7 +46,7 @@ papers:
     title: Cerebellar tonic inhibition orchestrates the maturation of information processing and motor coordination
     year: '2026'
   6I0mg_EAAAAJ:QIV2ME_5wuYC:
-    citations: 7
+    citations: 8
     title: Erase or hide? suppressing spurious unlearning neurons for robust unlearning
     year: '2026'
   6I0mg_EAAAAJ:R3hNpaxXUhUC:
@@ -58,7 +58,7 @@ papers:
     title: Dopamine-induced astrocytic Ca2+ signaling in mPFC is mediated by MAO-B in young mice, but by dopamine receptors in adult mice
     year: '2022'
   6I0mg_EAAAAJ:TQgYirikUcIC:
-    citations: 1
+    citations: 2
     title: Bilinear representation mitigates reversal curse and enables consistent model editing
     year: '2026'
   6I0mg_EAAAAJ:Tyk-4Ss8FVUC:
@@ -74,11 +74,11 @@ papers:
     title: Development of a Low-cost, Comprehensive Recording System for Circadian Rhythm Behavior
     year: '2018'
   6I0mg_EAAAAJ:Wp0gIr-vW9MC:
-    citations: 19
+    citations: 21
     title: "Integrating artificial intelligence and optogenetics for Parkinson\u2019s disease diagnosis and therapeutics in male mice"
     year: '2025'
   6I0mg_EAAAAJ:Y0pCki6q_DkC:
-    citations: 11
+    citations: 12
     title: A deafness associated protein TMEM43 interacts with KCNK3 (TASK-1) two-pore domain K+ (K2P) channel in the cochlea
     year: '2021'
   6I0mg_EAAAAJ:ZeXyd9-uunAC:
@@ -110,7 +110,7 @@ papers:
     title: Best1 shapes the depth and stability of NREM sleep
     year: '2026'
   6I0mg_EAAAAJ:eQOLeE2rZwMC:
-    citations: 171
+    citations: 172
     title: "Astrocytic urea cycle detoxifies A\u03B2-derived ammonia while impairing memory in Alzheimer\u2019s disease"
     year: '2022'
   6I0mg_EAAAAJ:hC7cP41nSMkC:
