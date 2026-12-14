@@ -1,8 +1,8 @@
 metadata:
-  last_updated: '2026-12-07'
+  last_updated: '2026-12-14'
 papers:
   6I0mg_EAAAAJ:-f6ydRqryjwC:
-    citations: 3
+    citations: 4
     title: 'AI Engram: In Search of Memory Traces in Artificial Intelligence'
     year: '2026'
   6I0mg_EAAAAJ:2osOgNQ5qMEC:
@@ -10,7 +10,7 @@ papers:
     title: Orai1 and Orai3 in combination with Stim1 mediate the majority of store-operated calcium entry in astrocytes
     year: '2017'
   6I0mg_EAAAAJ:3fE2CSJIrl8C:
-    citations: 15
+    citations: 16
     title: Transformer as a hippocampal memory consolidation model based on NMDAR-inspired nonlinearity
     year: '2023'
   6I0mg_EAAAAJ:4DMP91E08xMC:
@@ -22,7 +22,7 @@ papers:
     title: Egocentric 3D skeleton learning in a deep neural network encodes obese-like motion representations
     year: '2024'
   6I0mg_EAAAAJ:5nxA0vEk-isC:
-    citations: 73
+    citations: 74
     title: "Visualizing reactive astrocyte-neuron interaction in Alzheimer\u2019s disease using 11C-acetate and 18F-FDG"
     year: '2023'
   6I0mg_EAAAAJ:8k81kl-MbHgC:
@@ -130,7 +130,7 @@ papers:
     title: Excitation-inhibition imbalance leads to alteration of neuronal coherence and neurovascular coupling under acute stress
     year: '2020'
   6I0mg_EAAAAJ:u-x6o8ySG0sC:
-    citations: 62
+    citations: 63
     title: Tweety-homolog (Ttyh) family encodes the pore-forming subunits of the swelling-dependent volume-regulated anion channel (VRACswell) in the brain
     year: '2019'
   6I0mg_EAAAAJ:zYLM7Y9cAGgC:
